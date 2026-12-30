@@ -22,3 +22,4 @@ function publishPost(){let body=$("postText").value.trim();if(!body)return alert
 function renderPosts(){$("posts").innerHTML=posts.map(p=>'<div class="card"><b>'+esc(p.name)+'</b><p>'+esc(p.body)+'</p></div>').join("")||empty("المجتمع بانتظار أول مشاركة.");$("homePosts").innerHTML=posts.slice(0,2).map(p=>'<div class="card"><b>'+esc(p.name)+'</b><p>'+esc(p.body)+'</p></div>').join("")||empty("لا توجد مشاركات بعد.")}
 render();
 </script></html>
+<!-- Zentro Store deployment refresh: 2026-12-30 -->
